@@ -1,0 +1,20 @@
+
+## Chapter 2: Meaningful Names
+
+This chapter argues that naming is one of the most important acts in programming. Martin insists that names should reveal intent. A variable, function, or class name should tell you why it exists, what it does, and how it's used, without needing a comment to explain it. He warns against using abbreviations, single-letter variables (except in very short scopes like loop counters), encoded types (like Hungarian notation), and misleading names that suggest the wrong thing. Good names are pronounceable, searchable, and distinct from one another. The chapter emphasizes that renaming things as understanding grows is not weakness. It's professionalism.
+
+## Chapter 3: Functions
+
+Martin argues that functions should be small, ideally just a few lines, and do exactly one thing. The "one thing" principle is central: if a function does more than one thing, it should be broken down. He also stresses that functions should operate at a single level of abstraction, and that you should be able to read code top to bottom like a narrative (the "stepdown rule"). He discourages long argument lists, side effects, and output arguments. He argues that functions should either do something (commands) or answer something (queries), but never both. Error handling should be its own function, and the use of exceptions is preferred over returning error codes.
+
+## Chapter 4: Comments
+
+This chapter takes a somewhat contrarian stance: comments are, at best, a necessary evil. Martin believes that if code needs a comment to be understood, it's a signal that the code itself isn't clear enough. He distinguishes between good comments (legal notices, clarification of intent, warnings, TODOs, and amplification of something non-obvious) and bad comments, which include redundant comments that just repeat the code, misleading comments, noise comments, and commented-out code left lingering in the codebase. The overall message is that the best comment is one you found a way not to write, because expressive code speaks for itself.
+
+## Chapter 6: Objects and Data Structures
+
+This chapter draws a sharp distinction between objects and data structures. Objects hide their data behind abstractions and expose behavior through methods, while data structures expose their data directly and have little to no meaningful behavior. Martin introduces the "Law of Demeter," which says that a module should not know about the inner workings of the objects it manipulates. In practical terms, you shouldn't chain method calls through multiple layers of an object's internals. He also warns about "hybrids" that are half object and half data structure, which combine the worst of both worlds. The key takeaway is that choosing between objects and data structures is a deliberate design decision with real consequences for how easy it will be to add new types versus new behaviors.
+
+## General Summary
+
+These four chapters of *Clean Code* build a cohesive philosophy around writing software that is readable, maintainable, and professional. Martin's central thesis is that clean code reads like well-written prose. It communicates intent clearly without requiring mental gymnastics from the reader. Whether you're choosing a name, writing a function, deciding whether to leave a comment, or thinking carefully about how data and behavior relate to each other, every decision should serve the reader. Code is written once but read many times, so the cost of carelessness compounds. Martin treats clean coding not as an optional aesthetic preference but as a core professional discipline, one that separates programmers who merely make things work from those who craft software that can grow and be maintained over time.
